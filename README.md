@@ -1,12 +1,12 @@
-# 📊 Silverstone Streamlit Analytics Dashboard
+# Silverstone Streamlit Analytics Dashboard
 
 A comprehensive sales analytics dashboard built with Streamlit for analyzing customer behavior, inventory forecasting, and profit optimization.
 
-## 🎯 Overview
+## Overview
 
 This dashboard provides multi-dimensional analytics for sales data, featuring customer segmentation using RFM analysis and K-Means clustering, brand-level inventory forecasting with XGBoost, and detailed profit analysis across categories and brands.
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 - **Frontend**: Streamlit
 - **Data Processing**: pandas, numpy
@@ -15,7 +15,7 @@ This dashboard provides multi-dimensional analytics for sales data, featuring cu
 - **Clustering**: K-Means (6 segments)
 - **Forecasting**: XGBoost Regressor with time-series features
 
-## 📱 Page Functionality
+## Page Functionality
 
 ### 1. Dashboard Overview
 Executive summary providing high-level insights:
@@ -27,12 +27,12 @@ Executive summary providing high-level insights:
 ### 2. Customer Segmentation
 RFM (Recency, Frequency, Monetary) analysis with K-Means clustering:
 - **6 Customer Segments**:
-  - **Whales** 🐋 (Green): Highest spenders with excellent engagement
-  - **Loyal Customers** 💙 (Blue): High value, frequent purchasers
-  - **Potential Loyalists** 🟠 (Orange): Growing customers with potential
-  - **Promising** 🟣 (Purple): Medium value customers
-  - **At Risk** 🔴 (Red): Declining engagement, needs retention
-  - **Hibernating** ⚪ (Gray): Lowest engagement, dormant
+  - **Whales** (Green): Highest spenders with excellent engagement
+  - **Loyal Customers** (Blue): High value, frequent purchasers
+  - **Potential Loyalists** (Orange): Growing customers with potential
+  - **Promising**  (Purple): Medium value customers
+  - **At Risk**  (Red): Declining engagement, needs retention
+  - **Hibernating**  (Gray): Lowest engagement, dormant
 
 **Features**:
 - Interactive RFM scatter plots (configurable X/Y axes)
@@ -65,7 +65,7 @@ Search and browse customer information:
 - **Segment Filtering**: Browse top 50 customers by segment
 - **Data Export**: Download complete customer segmentation CSV
 
-## 🔄 Data Transformations
+##  Data Transformations
 
 ### RFM Metrics Computation
 1. **Recency**: Days since last purchase (lower is better)
@@ -104,7 +104,7 @@ Search and browse customer information:
 - **Category/Brand Grouping**: Aggregated profit, sales, and transaction counts
 - **Margin Calculation**: (Total Profit / Total Sales) × 100
 
-## 🚀 Setup Instructions
+##  Setup Instructions
 
 ### Prerequisites
 - Python 3.8 or higher
@@ -147,7 +147,7 @@ Search and browse customer information:
    
    Open your browser and navigate to `http://localhost:8501`
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 Silverstone_Streamlit_Dashboard/
@@ -163,7 +163,7 @@ Silverstone_Streamlit_Dashboard/
 └── Silverstone.csv          # Your data file (not included in repo)
 ```
 
-## 🔒 Security & Privacy
+##  Security & Privacy
 
 **Important**: This repository is public and does NOT include any sensitive data files:
 - All CSV files are excluded via `.gitignore`
@@ -172,7 +172,7 @@ Silverstone_Streamlit_Dashboard/
 
 **You must provide your own data file** (`Silverstone.csv`) following the schema outlined in the Setup Instructions.
 
-## 🎨 Features & Highlights
+##  Features & Highlights
 
 - **Interactive Visualizations**: All charts are interactive Plotly graphs with hover details
 - **Color-Coded Segments**: Consistent color scheme across all pages for easy recognition
@@ -181,7 +181,7 @@ Silverstone_Streamlit_Dashboard/
 - **Export Functionality**: Download customer segmentation data as CSV
 - **Data Quality Insights**: Reliability metrics for inventory forecasting
 
-## 📊 Sample Insights
+##  Sample Insights
 
 The dashboard helps answer questions like:
 - Who are my most valuable customers, and how can I retain them?
@@ -190,15 +190,15 @@ The dashboard helps answer questions like:
 - Which categories and brands are most profitable?
 - How reliable is my sales data for forecasting?
 
-## 🤝 Contributing
+##  Contributing
 
 This is a personal analytics project. If you have suggestions or improvements, feel free to fork and submit pull requests.
 
-## 📄 License
+##  License
 
 This project is open source and available under the MIT License.
 
-## 👤 Author
+##  Author
 
 **Hallowman3000**
 - GitHub: [@Hallowman3000](https://github.com/Hallowman3000)
